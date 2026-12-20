@@ -17,7 +17,7 @@ LeLe does not use maturity labels such as *Beta* or *Stable*. Progress is shown 
 
 | Repository | 00 | 01 | 02 | 03 | 04 | 05 |
 | --- | :-: | :-: | :-: | :-: | :-: | :-: |
-| [lele-docker](https://github.com/lele4all/lele-docker) — containers, images, networking, Compose, security | ✅ | ✅ | 🚧 | 🚧 | | |
+| [lele-docker](https://github.com/lele4all/lele-docker) — containers, images, networking, Compose, security | ✅ | ✅ | ✅ | 🚧 | | |
 
 Legend: ✅ available in every topic that plans the level · 🚧 in progress · blank: not started.
 For progress per topic, see each repository's README.
