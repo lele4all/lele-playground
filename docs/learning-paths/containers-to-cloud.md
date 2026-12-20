@@ -11,7 +11,7 @@ Developers with basic programming knowledge who want to build, package, deploy, 
 
 ```mermaid
 flowchart LR
-    git["Git and GitHub basics<br/>(lele-docker/00-prerequisites)"] --> docker["Docker<br/>(lele-docker)"]
+    git["Git and GitHub basics<br/>(lele-docker/01-containers/00-prerequisites)"] --> docker["Docker<br/>(lele-docker)"]
     docker --> k8s["Kubernetes<br/>(lele-kubernetes)"]
     k8s --> aws["AWS<br/>(lele-aws)"]
     aws --> tf["Terraform<br/>(lele-terraform)"]
@@ -19,8 +19,8 @@ flowchart LR
 
 | Step | Repository | Recommended levels | Environment |
 | --- | --- | --- | --- |
-| 1. Git and GitHub basics | `lele-docker` → `00-prerequisites` | 00 | Local |
-| 2. Docker | `lele-docker` | 01–02 | Local (Docker) |
+| 1. Git and GitHub basics | [`lele-docker`](https://github.com/lele4all/lele-docker) → `01-containers/00-prerequisites` | 00 | Local |
+| 2. Docker | [`lele-docker`](https://github.com/lele4all/lele-docker) | 01–02 | Local (Docker) |
 | 3. Kubernetes | `lele-kubernetes` | 01–02 | Local (Kind, Minikube) |
 | 4. AWS | `lele-aws` | 01–02 | LocalStack first, then AWS with cost notes |
 | 5. Terraform | `lele-terraform` | 01–02 | LocalStack first, then AWS with cost notes |

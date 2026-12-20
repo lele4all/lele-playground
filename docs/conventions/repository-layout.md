@@ -22,7 +22,7 @@ lele-<subject>/
 │   ├── 04-expert/
 │   ├── 05-real-world-projects/
 │   └── interview/         # Technical interview questions for this topic
-└── .github/workflows/     # Repository-specific checks
+└── .github/workflows/     # docs-quality (calls the shared workflow) and repository-specific checks
 ```
 
 Community files (`CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`, `SECURITY.md`, issue and pull request templates) are inherited

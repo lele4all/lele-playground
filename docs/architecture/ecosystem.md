@@ -62,7 +62,7 @@ flowchart TB
 
 | Repository | Owns | Must not contain |
 | --- | --- | --- |
-| `.github` | Community health files, issue and PR templates, organization profile | Learning content |
+| `.github` | Community health files, issue and PR templates, organization profile, reusable workflows | Learning content |
 | `lele-playground` | Catalog, learning paths, roadmap, conventions, ecosystem-wide ADRs | Technology tutorials |
 | `lele-<subject>` | Learning content for one subject, its projects, its own ADRs | Copies of other repositories' content |
 | `lele-architecture` | System design, case studies, interview-level architecture | Technology tutorials |
