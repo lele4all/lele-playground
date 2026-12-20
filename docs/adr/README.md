@@ -14,5 +14,6 @@ Repository-specific decisions live in each repository's `docs/adr/`.
 | [0007](0007-trunk-based-development.md) | Trunk-based development | Accepted |
 | [0008](0008-contribution-model.md) | Contribution model | Accepted |
 | [0009](0009-progress-without-maturity-labels.md) | Show progress without maturity labels | Accepted |
+| [0010](0010-reusable-workflows-in-organization-repository.md) | Reusable workflows in the organization repository | Accepted |
 
 To propose a new decision, copy [adr-template.md](adr-template.md), use the next number, and open a pull request.
