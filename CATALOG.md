@@ -1,7 +1,8 @@
 # Repository Catalog
 
-Every published LeLe repository, with the learning levels that are available today.
-Planned repositories are listed in the [roadmap](ROADMAP.md), not here.
+Every LeLe repository with available lessons, and the learning levels each one covers today.
+A repository appears here once at least one level is available. Planned and scaffolded repositories are listed in the
+[roadmap](ROADMAP.md) ([ADR-0011](docs/adr/0011-repository-creation-and-work-in-progress-limit.md)).
 
 LeLe does not use maturity labels such as *Beta* or *Stable*. Progress is shown by the levels each repository already covers
 ([ADR-0009](docs/adr/0009-progress-without-maturity-labels.md)).
