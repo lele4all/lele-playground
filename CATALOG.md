@@ -1,0 +1,26 @@
+# Repository Catalog
+
+Every published LeLe repository, with the learning levels that are available today.
+Planned repositories are listed in the [roadmap](ROADMAP.md), not here.
+
+LeLe does not use maturity labels such as *Beta* or *Stable*. Progress is shown by the levels each repository already covers
+([ADR-0009](docs/adr/0009-progress-without-maturity-labels.md)).
+
+## Ecosystem
+
+| Repository | Purpose |
+| --- | --- |
+| [lele-playground](https://github.com/lele4all/lele-playground) | Entry point: catalog, learning paths, roadmap, ecosystem decisions |
+| [.github](https://github.com/lele4all/.github) | Organization-wide community files and templates |
+
+## Technology repositories
+
+| Repository | 00 | 01 | 02 | 03 | 04 | 05 |
+| --- | :-: | :-: | :-: | :-: | :-: | :-: |
+| *None published yet. The first one is `lele-docker`.* | | | | | | |
+
+Legend: ✅ available · 🚧 in progress · blank: not started.
+
+## Cross-cutting repositories
+
+*None published yet. See the [roadmap](ROADMAP.md).*

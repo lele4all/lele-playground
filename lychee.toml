@@ -1,0 +1,9 @@
+# Link checker configuration for docs-quality workflow.
+# Links to lele4all repositories that do not exist yet are excluded until they are created.
+exclude = [
+  "^https://github.com/lele4all/lele-docker",
+  "^https://github.com/lele4all/lele-architecture",
+  "^https://github.com/lele4all/lele-playground/discussions",
+]
+max_retries = 3
+accept = ["200..=299", "429"]
