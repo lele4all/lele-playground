@@ -32,7 +32,7 @@ Each repository is scaffolded once its proposal is approved. Content follows the
 
 | Repository | Proposal | Scaffold | Content |
 | --- | --- | --- | --- |
-| [`lele-kubernetes`](https://github.com/lele4all/lele-kubernetes) — Kind first, Minikube best effort | Approved | Published | Second content slot, alongside `lele-docker` (see Now) |
+| [`lele-kubernetes`](https://github.com/lele4all/lele-kubernetes) — Kind first, Minikube best effort | Approved | Published | In progress: `01-cluster-basics` levels 00–02 available (see Now and the [catalog](CATALOG.md)) |
 | `lele-aws` — local emulation first; real AWS with cost notes | To write | After approval | When a content slot is free |
 | `lele-terraform` — local providers before real cloud | To write | After approval | When a content slot is free |
 
