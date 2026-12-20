@@ -4,10 +4,17 @@
   <img src="docs/assets/lele-playground-logo.png" alt="lele-playground logo: an open book drawn as a network of nodes above building blocks with a play button, with the text lele-playground, Let's Learn!" width="280">
 </p>
 
-**Learn by doing. Build by practicing. Grow by sharing.**
+**LeLe = Let's Learn.**
 
-Welcome to **LeLe (Let's Learn)**, an open-source educational ecosystem for learning technology through practice.
-This repository is the entry point: it explains how LeLe works and points you to every learning repository.
+LeLe is an open-source educational ecosystem created to help students and technology professionals learn technology
+through practice, build real-world engineering skills, and succeed in technical interviews. Each technology has its own
+repository with progressive levels, from prerequisites to real-world projects, plus hands-on exercises, challenges, and
+interview questions focused on understanding, not memorization.
+
+**lele-playground is your starting point.** Here you will find how LeLe works, the learning paths, the catalog of all
+repositories, the roadmap, and how to contribute.
+
+*Learn by doing. Build by practicing. Grow by sharing.*
 
 ## What you will find in LeLe
 
