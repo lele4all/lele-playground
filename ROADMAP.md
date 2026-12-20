@@ -19,6 +19,7 @@ These rules come from [ADR-0011](docs/adr/0011-repository-creation-and-work-in-p
 | Target | Repository | Scope |
 | --- | --- | --- |
 | 2027-03-31 | [`lele-docker`](https://github.com/lele4all/lele-docker) | Topics `01-containers` to `04-docker-compose` at levels 00–02, Git basics in `01-containers/00-prerequisites`, and the first guided project |
+| 2027-04-23 | [`lele-kubernetes`](https://github.com/lele4all/lele-kubernetes) | Topics `01-cluster-basics` to `05-packaging-and-delivery` at levels 00–02 on Kind, and the guided project that deploys the LeLe Shop catalog service |
 
 The ecosystem foundation (`lele-playground` and `.github`) is complete.
 
@@ -31,7 +32,7 @@ Each repository is scaffolded once its proposal is approved. Content follows the
 
 | Repository | Proposal | Scaffold | Content |
 | --- | --- | --- | --- |
-| `lele-kubernetes` — Kind first, Minikube best effort | Waiting for approval | After approval | Second content slot, alongside `lele-docker` |
+| [`lele-kubernetes`](https://github.com/lele4all/lele-kubernetes) — Kind first, Minikube best effort | Approved | Published | Second content slot, alongside `lele-docker` (see Now) |
 | `lele-aws` — local emulation first; real AWS with cost notes | To write | After approval | When a content slot is free |
 | `lele-terraform` — local providers before real cloud | To write | After approval | When a content slot is free |
 
