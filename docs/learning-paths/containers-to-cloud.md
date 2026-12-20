@@ -19,7 +19,7 @@ flowchart LR
 
 | Step | Repository | Recommended levels | Environment |
 | --- | --- | --- | --- |
-| 1. Git and GitHub basics | [`lele-docker`](https://github.com/lele4all/lele-docker) → `01-containers/00-prerequisites` | 00 | Local |
+| 1. Git and GitHub basics | [`lele-docker` → `01-containers/00-prerequisites`](https://github.com/lele4all/lele-docker/tree/main/01-containers/00-prerequisites) | 00 | Local |
 | 2. Docker | [`lele-docker`](https://github.com/lele4all/lele-docker) | 01–02 | Local (Docker) |
 | 3. Kubernetes | `lele-kubernetes` | 01–02 | Local (Kind, Minikube) |
 | 4. AWS | `lele-aws` | 01–02 | LocalStack first, then AWS with cost notes |
