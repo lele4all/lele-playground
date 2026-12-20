@@ -1,5 +1,9 @@
 # LeLe Playground
 
+<p align="center">
+  <img src="docs/assets/lele-playground-logo.png" alt="lele-playground logo: an open book drawn as a network of nodes above building blocks with a play button, with the text lele-playground, Let's Learn!" width="280">
+</p>
+
 **Learn by doing. Build by practicing. Grow by sharing.**
 
 Welcome to **LeLe (Let's Learn)**, an open-source educational ecosystem for learning technology through practice.
