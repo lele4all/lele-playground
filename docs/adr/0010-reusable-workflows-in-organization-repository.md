@@ -47,4 +47,4 @@ Chosen option: **2**.
 ## More Information
 
 - [Reusing workflows](https://docs.github.com/en/actions/sharing-automations/reusing-workflows) in the GitHub documentation.
-- Related: [ADR-0004](0004-repository-creation-and-implementation-order.md).
+- Related: [ADR-0011](0011-repository-creation-and-work-in-progress-limit.md), which supersedes ADR-0004.

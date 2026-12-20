@@ -1,10 +1,13 @@
 ---
-status: accepted
+status: superseded by ADR-0011
 date: 2026-12-20
 decision-makers: LeLe maintainer
 ---
 
 # 0004 — Repository creation rule and implementation order
+
+> Superseded by [ADR-0011](0011-repository-creation-and-work-in-progress-limit.md) on 2026-12-20.
+> The one-repository-per-quarter rule no longer applies.
 
 ## Context and Problem Statement
 

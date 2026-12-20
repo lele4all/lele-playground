@@ -5,9 +5,13 @@ so scope is deliberately small and dates may move.
 
 ## Rules that shape the roadmap
 
-- **One active technology repository at a time.** A new one starts only when the previous one has levels `00` to `02` complete
-  ([ADR-0004](docs/adr/0004-repository-creation-and-implementation-order.md)).
-- **Order follows the learning priorities:** Docker, Kubernetes, AWS, Terraform, Git and GitHub, Artificial Intelligence, CNAPP and Security.
+These rules come from [ADR-0011](docs/adr/0011-repository-creation-and-work-in-progress-limit.md).
+
+- **A repository is created only after its proposal is approved.** It starts as a scaffold: README, ADRs, CI,
+  topic folders, and an outline of levels `00` to `02` with the planned lessons.
+- **At most two technology repositories have content in progress at the same time.** Another one starts content
+  only when one of them completes levels `00` to `02`.
+- **Content order follows the learning priorities:** Docker, Kubernetes, AWS, Terraform, Git and GitHub, Artificial Intelligence, CNAPP and Security.
 - **Git basics are taught inside `lele-docker/01-containers/00-prerequisites`**, not in a separate repository, for now.
 
 ## Now
@@ -21,17 +25,22 @@ The ecosystem foundation (`lele-playground` and `.github`) is complete.
 Reaching `lele-docker` level 02 closes the **first milestone**. After it, external pull requests are accepted
 ([ADR-0008](docs/adr/0008-contribution-model.md)).
 
+## Next: scaffolds
+
+Each repository is scaffolded once its proposal is approved. Content follows the work-in-progress limit above.
+
+| Repository | Proposal | Scaffold | Content |
+| --- | --- | --- | --- |
+| `lele-kubernetes` — Kind first, Minikube best effort | Waiting for approval | After approval | Second content slot, alongside `lele-docker` |
+| `lele-aws` — local emulation first; real AWS with cost notes | To write | After approval | When a content slot is free |
+| `lele-terraform` — local providers before real cloud | To write | After approval | When a content slot is free |
+
 ## Later (not scheduled)
 
-Each item starts only when the previous technology repository satisfies the creation rule.
-
-1. `lele-kubernetes` — Kind and Minikube first.
-2. `lele-aws` — LocalStack first; real AWS usage with cost notes.
-3. `lele-terraform` — local providers and LocalStack before real cloud.
-4. `lele-ai` — LLMs, RAG, agents, AI-assisted engineering.
-5. `lele-cnapp` / `lele-devsecops` — cloud-native security.
-6. `lele-architecture` — system design and case studies, growing alongside the technology repositories.
-7. Integrated e-commerce project — combines the repositories above; host repository to be decided.
+1. `lele-ai` — LLMs, RAG, agents, AI-assisted engineering.
+2. `lele-cnapp` / `lele-devsecops` — cloud-native security.
+3. `lele-architecture` — system design and case studies, growing alongside the technology repositories.
+4. Integrated e-commerce project — combines the repositories above; host repository to be decided.
 
 ## Out of scope for now
 
