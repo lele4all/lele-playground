@@ -23,7 +23,7 @@ flowchart LR
 | 2. Docker | [`lele-docker`](https://github.com/lele4all/lele-docker) | 01–02 | Local (Docker) |
 | 3. Kubernetes | `lele-kubernetes` | 01–02 | Local (Kind, Minikube) |
 | 4. AWS | `lele-aws` | 01–02 | LocalStack first, then AWS with cost notes |
-| 5. Terraform | `lele-terraform` | 01–02 | LocalStack first, then AWS with cost notes |
+| 5. Terraform | `lele-terraform` | 01–02 | Docker provider first, no cloud account; AWS on a local emulator from level 03, real AWS with cost notes |
 
 Steps without a published repository are listed so you can see where the path leads.
 Check the [catalog](../../CATALOG.md) for what is available today.
