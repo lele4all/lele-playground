@@ -18,5 +18,6 @@ Repository-specific decisions live in each repository's `docs/adr/`.
 | [0011](0011-repository-creation-and-work-in-progress-limit.md) | Repository creation and work-in-progress limit | Accepted |
 | [0012](0012-sharing-application-images-between-repositories.md) | Sharing application images between repositories | Accepted |
 | [0013](0013-local-aws-emulation.md) | Local AWS emulation | Accepted |
+| [0014](0014-third-party-trademarks-in-names-and-logos.md) | Third-party trademarks in names and logos | Accepted |
 
 To propose a new decision, copy [adr-template.md](adr-template.md), use the next number, and open a pull request.
