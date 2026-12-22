@@ -40,7 +40,7 @@ Each repository is scaffolded once its proposal is approved. Content follows the
 | Repository | Proposal | Scaffold | Content |
 | --- | --- | --- | --- |
 | [`lele-kubernetes`](https://github.com/lele4all/lele-kubernetes) — Kind first, Minikube best effort | Approved | Published | Levels 00–02 available in all five topics, with the guided project (see the [catalog](CATALOG.md)); first milestone close pending |
-| `lele-aws` — local emulation first; real AWS with cost notes | Written, awaiting decisions | After approval | A content slot is free |
+| [`lele-aws`](https://github.com/lele4all/lele-aws) — local AWS emulator first ([ADR-0013](docs/adr/0013-local-aws-emulation.md)); real AWS from level 03 with cost notes | Approved | Published | Takes the slot `lele-docker` freed; first milestone target 2027-07-31 |
 | [`lele-terraform`](https://github.com/lele4all/lele-terraform) — Docker provider first, local AWS emulator, then real AWS with cost notes | Approved | Published | When `lele-kubernetes` frees its slot (about May 2027); first milestone target 2027-07-30 |
 
 ## Later (not scheduled)

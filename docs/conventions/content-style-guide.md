@@ -28,7 +28,7 @@
 
 ## Cloud and cost
 
-- Prefer local alternatives first (Docker Compose, LocalStack, Kind, Minikube).
+- Prefer local alternatives first (Docker Compose, Kind, Minikube, and the local AWS emulator from [ADR-0013](../adr/0013-local-aws-emulation.md)).
 - When real cloud resources are used, add a **Cost** note with an estimate and a **Cleanup** section.
 
 ## Diagrams
