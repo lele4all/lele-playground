@@ -19,7 +19,7 @@ These rules come from [ADR-0011](docs/adr/0011-repository-creation-and-work-in-p
 | Target | Repository | Scope |
 | --- | --- | --- |
 | 2027-07-30 | [`lele-terraform`](https://github.com/lele4all/lele-terraform) | First milestone: levels 00–02 of its first topics, in the content slot freed by `lele-kubernetes` |
-| 2027-07-31 | `lele-aws` | First milestone: levels 00–02 on a local AWS emulator, in the content slot freed by `lele-docker` |
+| 2027-07-31 | [`lele-aws`](https://github.com/lele4all/lele-aws) | First milestone: levels 00–02 on a local AWS emulator, in the content slot freed by `lele-docker` |
 
 ## Done
 
@@ -42,8 +42,8 @@ Each repository is scaffolded once its proposal is approved. Content follows the
 
 | Repository | Proposal | Scaffold | Content |
 | --- | --- | --- | --- |
-| `lele-aws` — local emulation first; real AWS with cost notes | Approved | In progress | Takes the slot freed by `lele-docker` (see Now) |
-| [`lele-terraform`](https://github.com/lele4all/lele-terraform) — Docker provider first, local AWS emulator, then real AWS with cost notes | Approved | Published | Takes the slot freed by `lele-kubernetes` (see Now) |
+| [`lele-aws`](https://github.com/lele4all/lele-aws) — local AWS emulator first ([ADR-0013](docs/adr/0013-local-aws-emulation.md)); real AWS from level 03 with cost notes | Approved | Published | Takes the slot `lele-docker` freed; first milestone target 2027-07-31 |
+| [`lele-terraform`](https://github.com/lele4all/lele-terraform) — Docker provider first, local AWS emulator, then real AWS with cost notes | Approved | Published | Takes the slot `lele-kubernetes` freed; first milestone target 2027-07-30 |
 
 ## Later (not scheduled)
 
