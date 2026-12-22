@@ -21,7 +21,7 @@ LeLe does not use maturity labels such as *Beta* or *Stable*. Progress is shown 
 | [lele-aws](https://github.com/lele4all/lele-aws) — AWS foundations, identity, storage, networking, serverless, on a local emulator | 🚧 | 🚧 | 🚧 | | | |
 | [lele-docker](https://github.com/lele4all/lele-docker) — containers, images, networking, Compose, security | ✅ | ✅ | ✅ | 🚧 | | |
 | [lele-kubernetes](https://github.com/lele4all/lele-kubernetes) — clusters, workloads, networking, storage, Helm on Kind | ✅ | ✅ | ✅ | | | |
-| [lele-terraform](https://github.com/lele4all/lele-terraform) — Terraform language, state, modules, testing, with Docker as the first target | 🚧 | 🚧 | 🚧 | | | |
+| [lele-terraform](https://github.com/lele4all/lele-terraform) — Terraform language, state, modules, testing, with Docker as the first target | ✅ | ✅ | ✅ | | | |
 
 Legend: ✅ available in every topic that plans the level · 🚧 in progress · blank: not started.
 For progress per topic, see each repository's README.

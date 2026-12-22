@@ -18,7 +18,6 @@ These rules come from [ADR-0011](docs/adr/0011-repository-creation-and-work-in-p
 
 | Target | Repository | Scope |
 | --- | --- | --- |
-| 2027-07-30 | [`lele-terraform`](https://github.com/lele4all/lele-terraform) | First milestone: levels 00–02 of its first topics, in the content slot freed by `lele-kubernetes` |
 | 2027-07-31 | [`lele-aws`](https://github.com/lele4all/lele-aws) | First milestone: levels 00–02 on a local AWS emulator, in the content slot freed by `lele-docker` |
 
 ## Done
@@ -28,13 +27,15 @@ These rules come from [ADR-0011](docs/adr/0011-repository-creation-and-work-in-p
 | 2026-12-20 | `.github` and [`lele-playground`](https://github.com/lele4all/lele-playground) | Ecosystem foundation: community files, ADRs, catalog, conventions |
 | 2026-12-20 | [`lele-docker`](https://github.com/lele4all/lele-docker) | **First milestone** (target was 2027-03-31): topics `01-containers` to `04-docker-compose` at levels 00–02, Git basics in `01-containers/00-prerequisites`, and the catalog service guided project, with green CI |
 | 2026-12-22 | [`lele-kubernetes`](https://github.com/lele4all/lele-kubernetes) | **First milestone** (target was 2027-04-23): topics `01-cluster-basics` to `05-packaging-and-delivery` at levels 00–02 on Kind, and the guided project that deploys the LeLe Shop catalog service with Helm and passes `helm test` in CI |
+| 2026-12-22 | [`lele-terraform`](https://github.com/lele4all/lele-terraform) | **First milestone** (target was 2027-07-30): topics `01-terraform-basics` to `04-testing-and-quality` at levels 00–02, and the guided project that rebuilds the LeLe Shop catalog as tested modules, applied and destroyed in CI with Terraform and OpenTofu |
 
 Closing a repository's first milestone opens it to external pull requests
 ([ADR-0008](docs/adr/0008-contribution-model.md)); see the
 [contribution guide](https://github.com/lele4all/.github/blob/main/CONTRIBUTING.md).
 It also frees a content slot under the work-in-progress limit. `lele-docker` freed the slot that `lele-aws` takes,
-and `lele-kubernetes` freed the slot that `lele-terraform` takes. New content beyond level 02 in a finished
-repository, such as `lele-docker/05-container-security`, continues without taking a slot.
+and `lele-kubernetes` freed the slot that `lele-terraform` used. `lele-terraform` closed its milestone too, so one slot is
+free for the next approved proposal. New content beyond level 02 in a finished repository, such as
+`lele-docker/05-container-security`, continues without taking a slot.
 
 ## Next: scaffolds
 
@@ -43,7 +44,6 @@ Each repository is scaffolded once its proposal is approved. Content follows the
 | Repository | Proposal | Scaffold | Content |
 | --- | --- | --- | --- |
 | [`lele-aws`](https://github.com/lele4all/lele-aws) — local AWS emulator first ([ADR-0013](docs/adr/0013-local-aws-emulation.md)); real AWS from level 03 with cost notes | Approved | Published | Takes the slot `lele-docker` freed; first milestone target 2027-07-31 |
-| [`lele-terraform`](https://github.com/lele4all/lele-terraform) — Docker provider first, local AWS emulator, then real AWS with cost notes | Approved | Published | Takes the slot `lele-kubernetes` freed; first milestone target 2027-07-30 |
 
 ## Later (not scheduled)
 
