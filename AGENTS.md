@@ -15,7 +15,7 @@ Human contributors should read the [contribution guide](https://github.com/lele4
 2. **Do not change approved decisions silently.** If a task conflicts with an ADR, stop and explain the conflict and its impact.
 3. **Inspect before proposing.** Never assume a repository's structure; read it first.
 4. **Propose before implementing significant changes**, and work incrementally.
-5. **Prefer free and local environments** (Docker Compose, LocalStack, Kind, Minikube). If real cloud resources are needed, state expected costs and include cleanup steps.
+5. **Prefer free and local environments** (Docker Compose, Kind, Minikube, and a local AWS emulator per [ADR-0013](docs/adr/0013-local-aws-emulation.md)). If real cloud resources are needed, state expected costs and include cleanup steps.
 6. **Do not add technologies, dependencies, or repositories that the task does not need.**
 7. **Validate your work.** Run the relevant checks (see below). Never claim a command or test ran if it did not.
 8. **Never commit secrets**, credentials, or personal data.

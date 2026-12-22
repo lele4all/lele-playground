@@ -17,7 +17,7 @@ flowchart TB
         arch["<b>lele-architecture</b><br/>[Software System]<br/>System design and case studies"]
     end
 
-    local["<b>Local environment</b><br/>[External System]<br/>Docker Compose, LocalStack, Kind, Minikube"]
+    local["<b>Local environment</b><br/>[External System]<br/>Docker Compose, Kind, Minikube, AWS Emulator"]
     cloud["<b>Cloud providers</b><br/>[External System]<br/>AWS first; Azure and GCP later"]
 
     learner -- "Starts here" --> playground
