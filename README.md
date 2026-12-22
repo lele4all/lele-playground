@@ -54,7 +54,7 @@ Each topic progresses through the same levels:
 
 ## Learning environment
 
-LeLe prefers **free and local** environments: Docker Compose, LocalStack, Kind, and Minikube.
+LeLe prefers **free and local** environments: Docker Compose, Kind, Minikube, and a local AWS emulator ([ADR-0013](docs/adr/0013-local-aws-emulation.md)).
 When real cloud resources are required, the material states the expected cost and includes cleanup steps.
 
 ## Using AI assistants

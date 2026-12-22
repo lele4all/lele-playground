@@ -22,7 +22,7 @@ Content should be accessible without sacrificing technical depth.
 - **Practice first.** Every concept leads to something you build or run.
 - **Professional context.** Material shows how engineers make decisions: trade-offs, ADRs, diagrams, testing, security, and cost awareness.
 - **Progressive.** Each topic moves through the same levels, from prerequisites to real-world projects.
-- **Local and free by default.** Most exercises run on a laptop with Docker Compose, LocalStack, Kind, or Minikube.
+- **Local and free by default.** Most exercises run on a laptop with Docker Compose, Kind, Minikube, or a local AWS emulator.
 - **Interview-ready.** Projects include *Interview Talking Points* that explain how to present the work.
 
 ## Technology scope
