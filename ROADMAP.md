@@ -33,21 +33,22 @@ Closing a repository's first milestone opens it to external pull requests
 [contribution guide](https://github.com/lele4all/.github/blob/main/CONTRIBUTING.md).
 It also frees a content slot under the work-in-progress limit. `lele-docker` freed the slot that `lele-aws` used,
 and `lele-kubernetes` freed the slot that `lele-terraform` used. Both of them closed their milestones too, so two slots are
-free for the next approved proposals. New content beyond level 02 in a finished repository, such as
+free. `lele-ai` takes one of them. New content beyond level 02 in a finished repository, such as
 `lele-docker/05-container-security`, continues without taking a slot.
 
 ## Next: scaffolds
 
 Each repository is scaffolded once its proposal is approved. Content follows the work-in-progress limit above.
 
-No scaffold is waiting for content now.
+| Repository | Proposal | Scaffold | Content |
+| --- | --- | --- | --- |
+| [`lele-ai`](https://github.com/lele4all/lele-ai) — applications that use language models, on a small local model first; hosted providers optional | Approved | Published | Takes one of the two free slots, once a local model passes the repository's model check; first milestone target 2027-02-28 |
 
 ## Later (not scheduled)
 
-1. `lele-ai` — LLMs, RAG, agents, AI-assisted engineering.
-2. `lele-cnapp` / `lele-devsecops` — cloud-native security.
-3. `lele-architecture` — system design and case studies, growing alongside the technology repositories.
-4. Integrated e-commerce project — combines the repositories above; host repository to be decided.
+1. `lele-cnapp` / `lele-devsecops` — cloud-native security.
+2. `lele-architecture` — system design and case studies, growing alongside the technology repositories.
+3. Integrated e-commerce project — combines the repositories above; host repository to be decided.
 
 ## Out of scope for now
 
