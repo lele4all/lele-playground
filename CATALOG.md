@@ -18,7 +18,7 @@ LeLe does not use maturity labels such as *Beta* or *Stable*. Progress is shown 
 
 | Repository | 00 | 01 | 02 | 03 | 04 | 05 |
 | --- | :-: | :-: | :-: | :-: | :-: | :-: |
-| [lele-ai](https://github.com/lele4all/lele-ai) — model APIs, evaluation, retrieval, agents and tools, AI-assisted engineering, on a small local model | 🚧 | 🚧 | 🚧 | | | |
+| [lele-ai](https://github.com/lele4all/lele-ai) — model APIs, evaluation, retrieval, agents and tools, AI-assisted engineering, on a small local model | ✅ | ✅ | ✅ | | | |
 | [lele-aws](https://github.com/lele4all/lele-aws) — AWS foundations, identity, storage, networking, serverless, on a local emulator | ✅ | ✅ | ✅ | | | |
 | [lele-docker](https://github.com/lele4all/lele-docker) — containers, images, networking, Compose, security | ✅ | ✅ | ✅ | 🚧 | | |
 | [lele-kubernetes](https://github.com/lele4all/lele-kubernetes) — clusters, workloads, networking, storage, Helm on Kind | ✅ | ✅ | ✅ | | | |
